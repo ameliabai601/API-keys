@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mystic Canvas Oracle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="title">🔮 Mystic Canvas Oracle</div>
+  <div class="subtitle">Draw with your hand — reveal what lies within</div>
+</header>
+<div class="divider"></div>
+
+<main>
+
+  <!-- Canvas -->
+  <div class="canvas-wrapper">
+    <canvas id="canvas" width="560" height="360"></canvas>
+  </div>
+
+  <!-- Toolbar -->
+  <div class="toolbar">
+    <div class="tool-group">
+      <span class="tool-label">Color</span>
+      <button class="color-btn active" style="background:#f0d080" data-color="#f0d080" onclick="setColor(this)"></button>
+      <button class="color-btn" style="background:#e8e8e8" data-color="#e8e8e8" onclick="setColor(this)"></button>
+      <button class="color-btn" style="background:#c04040" data-color="#c04040" onclick="setColor(this)"></button>
+      <button class="color-btn" style="background:#4080c0" data-color="#4080c0" onclick="setColor(this)"></button>
+      <button class="color-btn" style="background:#50c080" data-color="#50c080" onclick="setColor(this)"></button>
+    </div>
+    <div class="tool-group">
+      <span class="tool-label">Brush</span>
+      <input type="range" id="brush-size" min="2" max="24" value="5" />
+    </div>
+    <button class="clear-btn" onclick="clearCanvas()">Clear Canvas</button>
+  </div>
+
+  <!-- Oracle button -->
+  <button class="oracle-btn" id="oracle-btn" onclick="divinate()">
+    ✦ Reveal My Fate ✦
+  </button>
+
+  <!-- Result -->
+  <div id="result-panel">
+    <div class="result-header">🕯 The Oracle Speaks</div>
+    <div class="result-text" id="result-text"></div>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
